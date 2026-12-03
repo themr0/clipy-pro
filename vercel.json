@@ -1,0 +1,8 @@
+{
+  "buildCommand": "npm run vercel-build",
+  "framework": "nextjs",
+  "regions": ["bom"],
+  "env": {
+    "NEXT_TELEMETRY_DISABLED": "1"
+  }
+}
